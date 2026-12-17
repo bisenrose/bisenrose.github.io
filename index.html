@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rose Singh Bisen</title>
+<meta name="description" content="Rose Singh Bisen: machine learning for real scientific data, transient astronomy and LLM reliability.">
+<style>
+  :root { --bg:#fbfaf7; --ink:#1c1c1a; --muted:#6b6a66; --line:#e4e2dc; --accent:#2f5d8a; --soft:#eef3f8; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#141412; --ink:#ecebe6; --muted:#a09e97; --line:#2e2d2a; --accent:#8db6dd; --soft:#1f2b37; } }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif; }
+  a { color:var(--accent); text-decoration:none; } a:hover { text-decoration:underline; }
+  .wrap { max-width:760px; margin:0 auto; padding:48px 22px 64px; }
+  header { display:flex; gap:24px; align-items:center; margin-bottom:28px; }
+  header img { width:170px; height:auto; border-radius:10px; flex:none; }
+  h1 { font-size:30px; margin:0 0 4px; letter-spacing:-0.01em; }
+  .tag { color:var(--muted); margin:0 0 8px; }
+  .links a { margin-right:14px; font-size:15px; }
+  h2 { font-size:13px; text-transform:uppercase; letter-spacing:0.08em; color:var(--muted); margin:38px 0 12px; border-bottom:1px solid var(--line); padding-bottom:6px; }
+  .entry { margin:0 0 20px; }
+  .entry .t { font-weight:600; }
+  .entry .a, .entry .v { color:var(--muted); font-size:14.5px; }
+  .entry .x a { font-size:14px; margin-right:12px; }
+  .entry p { margin:4px 0 0; font-size:15px; }
+  .am { font-size:12.5px; color:var(--muted); margin-top:4px; }
+  .now { background:var(--soft); border-radius:10px; padding:14px 16px; font-size:15px; }
+  @media (max-width:560px) { header { flex-direction:column; align-items:flex-start; } header img { width:100%; max-width:320px; } }
+  footer { margin-top:44px; color:var(--muted); font-size:13px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <img src="rose.jpg" alt="Rose Singh Bisen">
+    <div>
+      <h1>Rose Singh Bisen</h1>
+      <p class="tag">Final-year CSE (AI &amp; ML), PES University, Bangalore. I work where machine learning meets real scientific data: transient astronomy and the reliability of language models.</p>
+      <div class="links">
+        <a href="mailto:rosesinghbisen@gmail.com">Email</a>
+        <a href="https://github.com/bisenrose">GitHub</a>
+        <a href="https://linkedin.com/in/rose-singh-bisen-8b0251266">LinkedIn</a>
+        <a href="cv.pdf">CV</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="now"><b>Now:</b> research intern at IUCAA on lensed supernovae in Rubin Observatory data, and running a
+    <a href="https://github.com/bisenrose/rubin-followup-agent">live follow-up agent on the Rubin alert stream</a> that posts
+    time-stamped picks before spectra arrive.</div>
+
+  <h2>Papers</h2>
+
+  <div class="entry">
+    <div class="t">Trajectory-Based Epistemic Dissonance: Detecting Contradictory Commitments Across Stochastic Language Model Generations</div>
+    <div class="a"><b>Rose Singh Bisen</b>&dagger;, Rachana Ramchandar&dagger;, Preksha M&dagger;, Bhaskarjyoti Das &nbsp;(&dagger; equal contribution)</div>
+    <div class="v">ISDIA 2027 (Springer), accepted</div>
+    <div class="x"><a href="papers/ted_isdia2027_accepted_manuscript.pdf">PDF (accepted manuscript)</a><a href="https://github.com/bisenrose/TED">Code &amp; data</a><a href="https://bisenrose.github.io/TED/">Interactive explorer</a></div>
+    <div class="am">This is an Accepted Manuscript version of a work accepted for publication in the ISDIA 2027 proceedings (Springer). A link to the published version will be added on publication.</div>
+  </div>
+
+  <div class="entry">
+    <div class="t">Lost in Rescaling: Label-Free Corrections and SHAP Under Simulation-to-Real Shift</div>
+    <div class="a"><b>Rose Singh Bisen</b>*, Lakshanyaa Shree &nbsp;(* corresponding author)</div>
+    <div class="v">ISDIA 2027 (Springer), accepted. An earlier sole-authored version was accepted for a poster at ADASS XXXVI and withdrawn to extend into the full paper.</div>
+    <div class="x"><a href="papers/lost_in_rescaling_isdia2027_accepted_manuscript.pdf">PDF (accepted manuscript)</a><a href="https://github.com/bisenrose/sim2real-transients">Code, pre-registrations &amp; results</a></div>
+    <div class="am">This is an Accepted Manuscript version of a work accepted for publication in the ISDIA 2027 proceedings (Springer). A link to the published version will be added on publication.</div>
+  </div>
+
+  <h2>Projects</h2>
+
+  <div class="entry">
+    <div class="t"><a href="https://github.com/bisenrose/rubin-followup-agent">Live follow-up agent on the Rubin alert stream</a></div>
+    <p>Every day, four policies (random, brightest, fastest-rising and an LLM) pick which new Rubin transients deserve a spectrum, and the picks are committed before anyone knows what the objects are. The LLM also records its beliefs about the objects it skips, so the project can test whether an agent that learns only from its own picks becomes blind to what it ignores.</p>
+  </div>
+
+  <div class="entry">
+    <div class="t"><a href="https://bisenrose.github.io/TED/">TED explorer</a></div>
+    <p>Browse every sampled response and score behind the TED paper: four open models, 59 cosmology prompts, 20 samples each.</p>
+  </div>
+
+  <div class="entry">
+    <div class="t"><a href="https://github.com/bisenrose/sim2real-transients">Simulation-to-real transfer for supernova classifiers</a></div>
+    <p>Why classifiers trained on PLAsTiCC simulations fail on DES, ZTF and YSE, and when label-free corrections work. Every phase was pre-registered before it was run.</p>
+  </div>
+
+  <div class="entry">
+    <div class="t"><a href="https://github.com/bisenrose/Autonomous-Debugging-Agent">Autonomous debugging agent</a> (team project)</div>
+    <p>A ReAct agent on a local open model that reads a failing test, proposes a diff, applies it and retries, evaluated on SWE-bench Lite.</p>
+  </div>
+
+  <h2>Experience</h2>
+  <div class="entry"><div class="t">Research Intern, IUCAA</div><div class="v">Aug 2026 &ndash; present &middot; Lensed supernovae in Rubin difference imaging, with Prof. Anupreeta More</div></div>
+  <div class="entry"><div class="t">R&amp;D Systems Intern, L&amp;T Semiconductor Technologies</div><div class="v">Aug &ndash; Oct 2026 &middot; Edge ML benchmarking on ARM and NPU hardware</div></div>
+  <div class="entry"><div class="t">Teaching Assistant, PES University</div><div class="v">Compiler Design and Responsible AI (Dec 2026 &ndash; present); Automata, Formal Languages and Logic (Aug &ndash; Dec 2025)</div></div>
+
+  <footer>Updated December 2026.</footer>
+</div>
+</body>
+</html>
